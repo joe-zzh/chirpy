@@ -1,0 +1,12 @@
+# secrets
+.env
+database.json
+
+# build artifacts
+out
+chirpy
+chirpy.exe
+*.exe
+
+# editor
+.vscode/
